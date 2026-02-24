@@ -1,0 +1,65 @@
+name: debt_crusher
+description: AI-powered debt recovery & spending tracker for Malaysians
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Supabase
+  supabase_flutter: ^2.3.0
+  
+  # State Management
+  flutter_riverpod: ^2.4.0
+  riverpod_annotation: ^2.3.0
+  
+  # Navigation
+  go_router: ^13.0.0
+  
+  # UI
+  fl_chart: ^0.66.0           # Charts & graphs
+  flutter_animate: ^4.3.0     # Animations
+  google_fonts: ^6.1.0        # Typography
+  flutter_svg: ^2.0.9         # SVG icons
+  shimmer: ^3.0.0             # Loading skeletons
+  
+  # SMS & Notifications (Android)
+  telephony: ^0.2.0           # SMS reading
+  flutter_local_notifications: ^17.0.0
+  
+  # Camera & OCR (receipt scanning)
+  camera: ^0.10.5
+  google_mlkit_text_recognition: ^0.11.0
+  
+  # Storage & Caching
+  shared_preferences: ^2.2.0
+  hive_flutter: ^1.1.0        # Local cache
+  path_provider: ^2.1.1
+  
+  # Utils
+  intl: ^0.19.0               # Date/number formatting
+  uuid: ^4.2.1
+  url_launcher: ^6.2.1
+  share_plus: ^7.2.1
+  
+  # PDF parsing
+  # pdf_text: ^0.3.1          # Will add when needed
+  
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  riverpod_generator: ^2.3.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/
